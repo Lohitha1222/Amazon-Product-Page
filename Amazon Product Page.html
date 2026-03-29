@@ -1,0 +1,143 @@
+<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Product Page Clone</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f3f3f3;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #131921;
+  color: white;
+  padding: 15px 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+/* LEFT - IMAGE */
+.product-img img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+/* CENTER - DETAILS */
+.product-details {
+  flex: 1;
+}
+
+.product-details h1 {
+  font-size: 24px;
+}
+
+.price {
+  color: #b12704;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.rating {
+  color: #ffa41c;
+}
+
+.product-details ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+/* RIGHT - BUY BOX */
+.buy-box {
+  width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.buy-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.cart {
+  background-color: #ffd814;
+}
+
+.buy {
+  background-color: #ffa41c;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">amazon.in</div>
+
+<div class="container">
+
+  <!-- IMAGE -->
+  <div class="product-img">
+    <img id="mainImage" src="https://m.media-amazon.com/images/I/61Iz2yy2CKL._SL1500_.jpg">
+  </div>
+
+  <!-- DETAILS -->
+  <div class="product-details">
+    <h1>THE MONK WHO SOLD HIS FERRARI</h1>
+    <div class="rating">★★★★☆ (4.2) (36,300)</div>
+    <div class="price">₹200</div>
+    <p>A renowned inspirational fiction, The Monk who sold his Ferrari is a revealing story that offers the readers a simple yet profound way to live life</p>
+  </div>
+
+  <!-- BUY BOX -->
+  <div class="buy-box">
+    <h2>₹200</h2>
+    <p>FREE delivery</p>
+    <button class="cart" onclick="addToCart()">Add to Cart</button>
+    <button class="buy" onclick="buyNow()">Buy Now</button>
+  </div>
+
+</div>
+
+<script>
+function addToCart() {
+  alert("Added to Cart 🛒");
+}
+
+function buyNow() {
+  alert("Proceeding to Checkout 💳");
+}
+</script>
+
+</body>
+</html>
+
